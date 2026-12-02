@@ -1,0 +1,100 @@
+# cursor animations
+# custom-shader = shaders/cursor_sweep.glsl
+custom-shader = shaders/cursor_warp.glsl
+
+custom-shader-animation = always
+
+# Shell / command
+command = /bin/zsh
+shell-integration = zsh
+
+# Font
+font-family = JetBrainsMono Nerd Font
+font-size = 14
+
+# Cursor
+cursor-style = block
+cursor-style-blink = true
+shell-integration-features = no-cursor
+mouse-hide-while-typing = true
+
+# Window
+window-decoration = true
+window-padding-x = 6
+window-padding-y = 0
+
+# Black / white / grey
+background = #000000
+foreground = #ffffff
+background-opacity = 0.40
+cursor-color = #ffffff
+
+# ANSI 0-7
+palette = 0=#000000
+palette = 1=#cc241d
+palette = 2=#98971a
+palette = 3=#d79921
+palette = 4=#458588
+palette = 5=#b16286
+palette = 6=#689d6a
+palette = 7=#d0d0d0
+
+# ANSI 8-15 (bright)
+palette = 8=#808080
+palette = 9=#fb4934
+palette = 10=#b8bb26
+palette = 11=#fabd2f
+palette = 12=#83a598
+palette = 13=#d3869b
+palette = 14=#8ec07c
+palette = 15=#ffffff
+
+# Selection
+selection-background = #404040
+selection-foreground = #ffffff
+
+# Remap Cmd+A to send Alt+A (so tmux sees it as M-a prefix)
+keybind = cmd+a=text:\x1ba
+
+# Remap Cmd+d/D/t/w → Meta sequences for tmux (no prefix needed)
+keybind = cmd+d=text:\x1bd
+keybind = cmd+shift+d=text:\x1bD
+keybind = cmd+t=text:\x1bt
+keybind = cmd+w=text:\x1bw
+keybind = cmd+j=text:\x1bj
+keybind = cmd+k=text:\x1bk
+# Ctrl+Shift+K → M-K so tmux can clear (Ctrl+K stays free for vim-tmux-navigator)
+keybind = ctrl+shift+k=text:\x1bK
+# Super+Shift+K → clear the terminal (ghostty native)
+keybind = super+shift+k=clear_screen
+
+# Same bindings via Ctrl (Ghostty intercepts before shell sees them)
+# ctrl+d intentionally omitted — handled by tmux (pass-through in nvim)
+keybind = ctrl+shift+d=text:\x1bD
+keybind = ctrl+t=text:\x1bt
+# ctrl+w intentionally omitted — handled by tmux (pass-through in nvim for Ctrl+w window commands)
+keybind = cmd+shift+[=unbind
+keybind = cmd+shift+]=unbind
+
+# Window switching: Cmd/Ctrl + physical number row → Meta+1..0
+keybind = cmd+digit_1=text:\x1b1
+keybind = cmd+digit_2=text:\x1b2
+keybind = cmd+digit_3=text:\x1b3
+keybind = cmd+digit_4=text:\x1b4
+keybind = cmd+digit_5=text:\x1b5
+keybind = cmd+digit_6=text:\x1b6
+keybind = cmd+digit_7=text:\x1b7
+keybind = cmd+digit_8=text:\x1b8
+keybind = cmd+digit_9=text:\x1b9
+keybind = cmd+digit_0=text:\x1b0
+keybind = ctrl+digit_1=text:\x1b1
+keybind = ctrl+digit_2=text:\x1b2
+keybind = ctrl+digit_3=text:\x1b3
+keybind = ctrl+digit_4=text:\x1b4
+keybind = ctrl+digit_5=text:\x1b5
+keybind = ctrl+digit_6=text:\x1b6
+keybind = ctrl+digit_7=text:\x1b7
+keybind = ctrl+digit_8=text:\x1b8
+keybind = ctrl+digit_9=text:\x1b9
+keybind = ctrl+digit_0=text:\x1b0
+
